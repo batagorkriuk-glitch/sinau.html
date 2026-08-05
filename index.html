@@ -4,31 +4,116 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Website Pertama</title>
+
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: linear-gradient(to right, #4facfe, #00f2fe);
-            color: white;
-            text-align: center;
-            padding-top: 100px;
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins', Arial, sans-serif;
         }
-        h1 {
-            font-size: 40px;
+
+        body{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            background:linear-gradient(135deg,#4facfe,#00f2fe,#43e97b);
+            background-size:300% 300%;
+            animation:bgMove 10s ease infinite;
         }
-        button {
-            padding: 10px 20px;
-            border: none;
-            border-radius: 10px;
-            background: white;
-            color: #4facfe;
-            font-weight: bold;
-            cursor: pointer;
+
+        @keyframes bgMove{
+            0%{background-position:0% 50%;}
+            50%{background-position:100% 50%;}
+            100%{background-position:0% 50%;}
+        }
+
+        .card{
+            width:90%;
+            max-width:450px;
+            padding:40px;
+            text-align:center;
+            border-radius:20px;
+            background:rgba(255,255,255,.15);
+            backdrop-filter:blur(15px);
+            -webkit-backdrop-filter:blur(15px);
+            border:1px solid rgba(255,255,255,.3);
+            box-shadow:0 10px 30px rgba(0,0,0,.2);
+            animation:fadeIn 1s ease;
+        }
+
+        @keyframes fadeIn{
+            from{
+                opacity:0;
+                transform:translateY(30px);
+            }
+            to{
+                opacity:1;
+                transform:translateY(0);
+            }
+        }
+
+        h1{
+            color:white;
+            font-size:38px;
+            margin-bottom:15px;
+        }
+
+        p{
+            color:white;
+            font-size:18px;
+            line-height:1.6;
+            margin-bottom:30px;
+        }
+
+        button{
+            padding:15px 35px;
+            border:none;
+            border-radius:50px;
+            background:white;
+            color:#2196F3;
+            font-size:18px;
+            font-weight:bold;
+            cursor:pointer;
+            transition:.3s;
+        }
+
+        button:hover{
+            transform:translateY(-4px) scale(1.05);
+            box-shadow:0 8px 20px rgba(0,0,0,.3);
+        }
+
+        .footer{
+            margin-top:25px;
+            color:white;
+            font-size:14px;
+            opacity:.8;
         }
     </style>
 </head>
 <body>
-    <h1>Halo dari GitHub 👋</h1>
-    <p>Ini website pertama aku yang di-run di Acode</p>
-    <button onclick=<"https://siatex-v2.smktexmaco-smg.sch.id"> klik di sini</button>
+
+<div class="card">
+
+    <h1>👋 Halo!</h1>
+
+    <p>
+        Selamat datang di website pertamaku yang di-host menggunakan
+        <b>GitHub Pages</b>.
+        <br><br>
+        Klik tombol di bawah untuk masuk ke website SIATEX.
+    </p>
+
+    <button onclick="window.location.href='https://siatex-v2.smktexmaco-smg.sch.id'">
+        🚀 Masuk ke SIATEX
+    </button>
+
+    <div class="footer">
+        © 2026 • Dibuat oleh Wildhan Faizi
+    </div>
+
+</div>
+
 </body>
 </html>
